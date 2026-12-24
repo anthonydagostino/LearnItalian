@@ -74,10 +74,7 @@ git clone https://github.com/anthonydagostino/LearnItalian.git parla
 cd parla
 ```
 
-> **Branch:** until the work is merged into `main`, check out the branch it lives on:
-> ```bash
-> git checkout claude/parla-italian-trainer-s6halt
-> ```
+Make sure you're on `main` (`git checkout main`) — that's the branch to deploy and update from.
 
 ---
 
